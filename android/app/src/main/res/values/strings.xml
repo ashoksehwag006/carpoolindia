@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">CarPoolIndia</string>
+    <string name="title_activity_main">CarPoolIndia</string>
+    <string name="package_name">com.ashokkumar.carpoolindia</string>
+    <string name="custom_url_scheme">com.ashokkumar.carpoolindia</string>
+</resources>
